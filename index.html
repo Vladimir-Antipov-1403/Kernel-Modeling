@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kernel Modeling — AI-студия разработки. Telegram-боты, автоматизации n8n, лендинги и MVP. Быстро, понятно, с фиксированной ценой. Санкт-Петербург.">
+    <meta name="keywords" content="разработка ботов, telegram бот, автоматизация бизнеса, n8n, разработка лендингов, MVP, AI разработка, Санкт-Петербург">
+    <meta name="author" content="Kernel Modeling">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Kernel Modeling — AI-разработка продуктов и автоматизаций">
+    <meta property="og:description" content="Telegram-боты, автоматизации, лендинги и MVP. Делаем в 2–3 раза быстрее с помощью AI. Фиксированные цены и сроки.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kernel-modeling.ru">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Kernel Modeling">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kernel Modeling — AI-разработка">
+    <meta name="twitter:description" content="Telegram-боты, автоматизации, лендинги. Быстро и с фиксированной ценой.">
+    
+    <title>Kernel Modeling — AI-разработка продуктов и автоматизаций</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://kernel-modeling.ru">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Микроразметка Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Kernel Modeling",
+        "description": "AI-студия разработки программных продуктов: Telegram-боты, автоматизации, веб-разработка",
+        "url": "https://kernel-modeling.ru",
+        "logo": "https://kernel-modeling.ru/favicon.svg",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Санкт-Петербург",
+            "addressCountry": "RU"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "url": "https://t.me/mrskllr"
+        },
+        "sameAs": [
+            "https://t.me/mrskllr"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <svg class="logo__icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#111"/>
+                    <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="#fff" stroke-width="1.5"/>
+                    <circle cx="16" cy="16" r="3" fill="#fff"/>
+                </svg>
+                <span class="logo__text">Kernel Modeling</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#pricing" class="nav__link">Цены</a>
+                <a href="#process" class="nav__link">Процесс</a>
+                <a href="#cases" class="nav__link">Кейсы</a>
+                <a href="#faq" class="nav__link">FAQ</a>
+            </nav>
+            <a href="https://t.me/mrskllr" class="btn btn--primary header__cta" target="_blank" rel="noopener">
+                Написать в Telegram
+            </a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <h1 class="hero__title">AI-разработка продуктов<br>и автоматизаций</h1>
+                <p class="hero__subtitle">Делаем Telegram-ботов, автоматизации и веб-продукты в 2–3 раза быстрее с помощью AI. Фиксированная цена и сроки — как на маркетплейсе услуг.</p>
+                <div class="hero__badges">
+                    <span class="badge">Скорость ×2–3</span>
+                    <span class="badge">Понятный результат</span>
+                    <span class="badge">Фикс-пакеты</span>
+                </div>
+                <a href="https://t.me/mrskllr" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+                    Обсудить проект
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section__title">Что делаем</h2>
+                <p class="section__subtitle">Три направления, которые закрывают 90% задач малого бизнеса</p>
+                
+                <div class="services__grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Telegram и чат-боты</h3>
+                        <p class="service-card__desc">Боты для приёма заказов, бронирования, опросов. AI-консультанты с GPT/Claude, которые отвечают 24/7.</p>
+                        <ul class="service-card__list">
+                            <li>Приём заказов и заявок</li>
+                            <li>Бронирование и запись</li>
+                            <li>Опросы и сбор обратной связи</li>
+                            <li>AI-консультант по базе знаний</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Автоматизации</h3>
+                        <p class="service-card__desc">Связываем CRM, 1С, почту, мессенджеры и таблицы в единый поток. Рутина работает сама.</p>
+                        <ul class="service-card__list">
+                            <li>Интеграция CRM + мессенджеры</li>
+                            <li>Автообработка заявок</li>
+                            <li>Синхронизация 1С и таблиц</li>
+                            <li>Триггерные уведомления</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 21V9"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Веб-разработка</h3>
+                        <p class="service-card__desc">Лендинги, личные кабинеты, MVP веб-приложений. Быстрый запуск без лишних функций.</p>
+                        <ul class="service-card__list">
+                            <li>Продающие лендинги</li>
+                            <li>Личные кабинеты клиентов</li>
+                            <li>Админ-панели</li>
+                            <li>MVP за 2–4 недели</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <p class="services__extra">+ Генерация AI-изображений для сайтов и соцсетей — как дополнительная услуга</p>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <h2 class="section__title">Пакеты и цены</h2>
+                <p class="section__subtitle">Выберите подходящий вариант или опишите задачу — подберём индивидуально</p>
+                
+                <div class="pricing__grid">
+                    <!-- Starter -->
+                    <div class="price-card">
+                        <div class="price-card__header">
+                            <h3 class="price-card__name">Старт</h3>
+                            <p class="price-card__desc">Быстрое решение одной задачи</p>
+                        </div>
+                        <div class="price-card__price">
+                            <span class="price-card__amount">5 000 – 15 000 ₽</span>
+                            <span class="price-card__period">2–5 дней</span>
+                        </div>
+                        <ul class="price-card__features">
+                            <li>Простой Telegram-бот</li>
+                            <li>1 автоматизация (до 5 шагов)</li>
+                            <li>Лендинг на шаблоне</li>
+                            <li>1 раунд правок</li>
+                            <li>Базовая документация</li>
+                        </ul>
+                        <a href="https://t.me/mrskllr" class="btn btn--outline btn--full" target="_blank" rel="noopener">Выбрать</a>
+                    </div>
+                    
+                    <!-- Business -->
+                    <div class="price-card price-card--featured">
+                        <div class="price-card__badge">Популярный</div>
+                        <div class="price-card__header">
+                            <h3 class="price-card__name">Бизнес</h3>
+                            <p class="price-card__desc">Полноценное решение под ключ</p>
+                        </div>
+                        <div class="price-card__price">
+                            <span class="price-card__amount">15 000 – 40 000 ₽</span>
+                            <span class="price-card__period">5–10 дней</span>
+                        </div>
+                        <ul class="price-card__features">
+                            <li>Бот с AI или интеграциями</li>
+                            <li>Комплексная автоматизация</li>
+                            <li>Уникальный дизайн лендинга</li>
+                            <li>2 раунда правок</li>
+                            <li>Подробная документация</li>
+                            <li>14 дней поддержки</li>
+                        </ul>
+                        <a href="https://t.me/mrskllr" class="btn btn--primary btn--full" target="_blank" rel="noopener">Выбрать</a>
+                    </div>
+                    
+                    <!-- Pro -->
+                    <div class="price-card">
+                        <div class="price-card__header">
+                            <h3 class="price-card__name">Pro</h3>
+                            <p class="price-card__desc">Сложные проекты и MVP</p>
+                        </div>
+                        <div class="price-card__price">
+                            <span class="price-card__amount">40 000 – 100 000 ₽</span>
+                            <span class="price-card__period">2–4 недели</span>
+                        </div>
+                        <ul class="price-card__features">
+                            <li>MVP веб-приложения</li>
+                            <li>Сложные интеграции (API, 1С)</li>
+                            <li>Личный кабинет + админка</li>
+                            <li>Неограниченные правки</li>
+                            <li>Полная документация</li>
+                            <li>30 дней поддержки</li>
+                            <li>Приоритетная связь</li>
+                        </ul>
+                        <a href="https://t.me/mrskllr" class="btn btn--outline btn--full" target="_blank" rel="noopener">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="process" id="process">
+            <div class="container">
+                <h2 class="section__title">Как мы работаем</h2>
+                <p class="section__subtitle">5 понятных шагов от идеи до запуска</p>
+                
+                <div class="process__timeline">
+                    <div class="process__step">
+                        <div class="process__number">1</div>
+                        <div class="process__content">
+                            <h3>Бриф</h3>
+                            <p>Вы описываете задачу в Telegram. Уточняем детали, задаём вопросы. 15–30 минут.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">2</div>
+                        <div class="process__content">
+                            <h3>Оценка и договор</h3>
+                            <p>В течение 24 часов — точная цена и срок. Фиксируем в договоре или на платформе (Kwork, FL.ru).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">3</div>
+                        <div class="process__content">
+                            <h3>Разработка</h3>
+                            <p>Работаем спринтами. Показываем промежуточный результат, собираем обратную связь.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">4</div>
+                        <div class="process__content">
+                            <h3>Тестирование и правки</h3>
+                            <p>Вы проверяете, мы исправляем. Количество раундов — по выбранному пакету.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">5</div>
+                        <div class="process__content">
+                            <h3>Запуск и поддержка</h3>
+                            <p>Деплоим, передаём доступы и документацию. Поддержка — по пакету или отдельно.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cases -->
+        <section class="cases" id="cases">
+            <div class="container">
+                <h2 class="section__title">Примеры проектов</h2>
+                <p class="section__subtitle">Типовые задачи, которые мы решаем</p>
+                
+                <div class="cases__grid">
+                    <article class="case-card">
+                        <div class="case-card__badge">Sample</div>
+                        <h3 class="case-card__title">Бот записи для барбершопа</h3>
+                        <p class="case-card__desc">Telegram-бот с выбором мастера, услуги и времени. Синхронизация с Google Calendar, напоминания клиентам за 2 часа.</p>
+                        <div class="case-card__meta">
+                            <span class="case-card__tag">Telegram-бот</span>
+                            <span class="case-card__tag">Интеграция</span>
+                        </div>
+                        <div class="case-card__result">
+                            <span>5 дней</span>
+                            <span>12 000 ₽</span>
+                        </div>
+                    </article>
+                    
+                    <article class="case-card">
+                        <div class="case-card__badge">Sample</div>
+                        <h3 class="case-card__title">Автоматизация заявок для агентства</h3>
+                        <p class="case-card__desc">Заявки с сайта → amoCRM → уведомление в Telegram менеджеру → автоматический email клиенту. Всё на n8n.</p>
+                        <div class="case-card__meta">
+                            <span class="case-card__tag">n8n</span>
+                            <span class="case-card__tag">CRM</span>
+                        </div>
+                        <div class="case-card__result">
+                            <span>3 дня</span>
+                            <span>8 000 ₽</span>
+                        </div>
+                    </article>
+                    
+                    <article class="case-card">
+                        <div class="case-card__badge">Sample</div>
+                        <h3 class="case-card__title">AI-консультант для интернет-магазина</h3>
+                        <p class="case-card__desc">Чат-бот на базе Claude, обученный на каталоге товаров. Отвечает на вопросы, помогает выбрать, передаёт сложные кейсы менеджеру.</p>
+                        <div class="case-card__meta">
+                            <span class="case-card__tag">AI-бот</span>
+                            <span class="case-card__tag">Claude API</span>
+                        </div>
+                        <div class="case-card__result">
+                            <span>7 дней</span>
+                            <span>25 000 ₽</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2 class="section__title">Частые вопросы</h2>
+                
+                <div class="faq__list">
+                    <details class="faq__item">
+                        <summary class="faq__question">Какие сроки разработки?</summary>
+                        <div class="faq__answer">
+                            <p>Зависит от сложности: простой бот — 2–3 дня, автоматизация — 3–5 дней, лендинг — 5–7 дней, MVP — 2–4 недели. Точный срок фиксируем до начала работы.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Сколько правок включено?</summary>
+                        <div class="faq__answer">
+                            <p>В пакете «Старт» — 1 раунд, «Бизнес» — 2 раунда, «Pro» — без ограничений в рамках ТЗ. Правки вне ТЗ оцениваются отдельно.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Какие доступы нужны от меня?</summary>
+                        <div class="faq__answer">
+                            <p>Зависит от проекта: для бота — токен от @BotFather, для интеграций — API-ключи сервисов, для сайта — доступ к хостингу или домену. Помогаем получить всё необходимое.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Работаете по NDA?</summary>
+                        <div class="faq__answer">
+                            <p>Да, подписываем NDA по запросу. Для проектов через Kwork/FL.ru действуют правила платформы по конфиденциальности.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Есть ли поддержка после сдачи?</summary>
+                        <div class="faq__answer">
+                            <p>«Бизнес» — 14 дней, «Pro» — 30 дней бесплатной поддержки. Далее — по договору: разовые задачи или абонемент.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">С какими сервисами интегрируетесь?</summary>
+                        <div class="faq__answer">
+                            <p>amoCRM, Битрикс24, 1С (через API), Google Sheets, Notion, Telegram, WhatsApp Business, почтовые сервисы, платёжные системы (ЮKassa, Tinkoff). Если сервис имеет API — скорее всего, подключим.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Как оплачивать?</summary>
+                        <div class="faq__answer">
+                            <p>Через Kwork/FL.ru (безопасная сделка), по счёту для ИП/ООО, или напрямую на карту для физлиц. Работаем по 50% предоплате для прямых заказов.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq__item">
+                        <summary class="faq__question">Что нужно подготовить до старта?</summary>
+                        <div class="faq__answer">
+                            <p>Описание задачи (можно голосом в Telegram), примеры похожих решений (если есть), доступы к нужным сервисам. Всё остальное уточним на брифе.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <div class="container cta__inner">
+                <h2 class="cta__title">Опишите задачу — оценим за 24 часа</h2>
+                <p class="cta__subtitle">Напишите в Telegram, что нужно сделать. Ответим с ценой и сроком в течение дня.</p>
+                <a href="https://t.me/mrskllr" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.05-.2s-.16-.05-.23-.03c-.1.03-1.74 1.11-4.91 3.25-.46.32-.88.47-1.25.46-.41-.01-1.21-.23-1.8-.43-.73-.24-1.31-.37-1.26-.79.03-.22.33-.45.91-.68 3.56-1.55 5.94-2.57 7.14-3.07 3.4-1.42 4.1-1.67 4.57-1.68.1 0 .33.02.47.13.12.09.16.21.17.3.01.06.02.18.01.28z"/>
+                    </svg>
+                    Написать в Telegram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <svg class="logo__icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="#111"/>
+                        <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="#fff" stroke-width="1.5"/>
+                        <circle cx="16" cy="16" r="3" fill="#fff"/>
+                    </svg>
+                    <span class="logo__text">Kernel Modeling</span>
+                </a>
+                <p class="footer__desc">AI-студия разработки.<br>Санкт-Петербург</p>
+            </div>
+            
+            <div class="footer__links">
+                <h4>Услуги</h4>
+                <a href="#services">Telegram-боты</a>
+                <a href="#services">Автоматизации</a>
+                <a href="#services">Веб-разработка</a>
+            </div>
+            
+            <div class="footer__links">
+                <h4>Информация</h4>
+                <a href="#pricing">Цены</a>
+                <a href="#process">Как работаем</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            
+            <div class="footer__contact">
+                <h4>Связаться</h4>
+                <a href="https://t.me/mrskllr" target="_blank" rel="noopener" class="footer__telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.05-.2s-.16-.05-.23-.03c-.1.03-1.74 1.11-4.91 3.25-.46.32-.88.47-1.25.46-.41-.01-1.21-.23-1.8-.43-.73-.24-1.31-.37-1.26-.79.03-.22.33-.45.91-.68 3.56-1.55 5.94-2.57 7.14-3.07 3.4-1.42 4.1-1.67 4.57-1.68.1 0 .33.02.47.13.12.09.16.21.17.3.01.06.02.18.01.28z"/>
+                    </svg>
+                    @mrskllr
+                </a>
+                <p class="footer__email"><!-- PLACEHOLDER: email@kernel-modeling.ru --></p>
+            </div>
+        </div>
+        
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© 2025 Kernel Modeling. Санкт-Петербург, Россия.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
